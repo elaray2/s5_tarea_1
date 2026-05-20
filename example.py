@@ -32,4 +32,4 @@ for etiqueta, validar in campos:
             break
         print(" Dato inválido, intenta de nuevo.\n")
 
-print("\n Registro exitoso:", datos)
+print("\n Registro exitoso:", datos)# version 2
